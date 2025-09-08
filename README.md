@@ -1,0 +1,1 @@
+Thầy cứ chọn Debug hoặc run file running là chạy được cả 10 bài á thầy, còn output thì thầy cứ kiểm tra trong mấy cái folder
